@@ -64,7 +64,7 @@ SkyFare-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SkyFare-AI.git
+git clone https://github.com/anshnegi2005/SkyFare-AI
 ```
 
 ### 2. Navigate to Project Directory
