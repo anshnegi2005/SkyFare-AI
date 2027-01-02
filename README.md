@@ -1,9 +1,8 @@
-
 # ✈️ SkyFare AI – Flight Fare Prediction System
 
-An AI-powered Flight Fare Prediction System built using Python, Machine Learning, FastAPI, and Streamlit.
+SkyFare AI is an AI-powered Flight Fare Prediction System built using Python, Machine Learning, FastAPI, and Streamlit.
 
-SkyFare AI predicts estimated flight ticket prices based on airline, source city, destination city, number of stops, and days left before departure. It also provides an interactive analytics dashboard to explore flight fare patterns and prediction trends.
+It predicts estimated flight ticket prices based on airline, source city, destination city, number of stops, and days left before departure. It also provides an interactive analytics dashboard to explore flight fare patterns and prediction trends.
 
 ## 🚀 Features
 
@@ -30,6 +29,8 @@ SkyFare AI predicts estimated flight ticket prices based on airline, source city
 | Scikit-learn | Machine Learning |
 | FastAPI | Backend Development |
 | Streamlit | Frontend Development |
+| HTML | Frontend Structure |
+| CSS | Frontend Styling |
 | Pandas | Data Processing |
 | NumPy | Numerical Computing |
 | Plotly | Interactive Visualizations |
@@ -51,6 +52,7 @@ SkyFare-AI/
 │       └── data_analysis.py
 │
 ├── data/
+│   └── predictions.csv
 │
 ├── flight_model.pkl
 ├── model_columns.pkl
@@ -64,7 +66,7 @@ SkyFare-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/anshnegi2005/SkyFare-AI
+git clone https://github.com/anshnegi2005/SkyFare-AI.git
 ```
 
 ### 2. Navigate to Project Directory
@@ -81,7 +83,7 @@ python -m venv venv
 
 ### 4. Activate Virtual Environment
 
-Windows:
+**Windows:**
 
 ```bash
 venv\Scripts\activate
@@ -100,7 +102,7 @@ pip install -r requirements.txt
 Open the first terminal and navigate to the project directory:
 
 ```bash
-cd C:\Users\Ansh\Desktop\flight
+cd C:\Users\Ansh\Desktop\SkyFare-AI
 ```
 
 Start the backend:
@@ -109,11 +111,11 @@ Start the backend:
 uvicorn backend.main:app --reload
 ```
 
-Backend URL:
+**Backend URL:**
 
 http://127.0.0.1:8000
 
-API Documentation:
+**API Documentation:**
 
 http://127.0.0.1:8000/docs
 
@@ -121,19 +123,19 @@ http://127.0.0.1:8000/docs
 
 Open a second terminal.
 
-First, navigate to the main project folder:
+Navigate to the main project directory:
 
 ```bash
-cd C:\Users\Ansh\Desktop\flight
+cd C:\Users\Ansh\Desktop\SkyFare-AI
 ```
 
-Now start the Streamlit frontend:
+Start the Streamlit frontend:
 
 ```bash
 streamlit run frontend/app.py
 ```
 
-Frontend URL:
+**Frontend URL:**
 
 http://localhost:8501
 
@@ -151,7 +153,9 @@ This file stores generated flight fare predictions and is used for displaying pr
 
 **Ansh Singh Negi**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: [anshnegi2005](https://github.com/anshnegi2005)
+
+LinkedIn: [Ansh Negi](https://www.linkedin.com/in/ansh-negi-160198290/)
 
 ---
 
